@@ -1,0 +1,162 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body {
+    font-family: Arial,sans-serif;
+    background:#f1f5f9;
+    color:#1e293b;
+    padding: 25px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color:#2563eb;
+    margin-bottom: 10px;
+}
+
+.form-box{
+    background: white;
+    padding:25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #00000010;
+    margin-bottom: 25px;
+}
+
+.form-box h2{
+    margin-bottom: 20px;
+}
+
+form label{
+    display:block;
+    margin:12px 0 6px;
+    font-weight:bold;
+}
+
+form input,
+form select{
+    width:100%;
+    padding:12px;
+    border:1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+form input:focus,
+form select:focus{
+    outline:none;
+    border-color:#2563eb;
+}
+
+button {
+    padding: 11px 18px;
+    border:none;
+    border-radius: 6px;
+    background: #2563eb;
+    color:white;
+    cursor: pointer;
+    margin-top:15px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#message {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #00000010;
+}
+
+.stat-card h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.stat-card p {
+    color: #2563eb;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.list-title {
+    margin-bottom: 15px;
+}
+
+.employee-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.employee-card {
+    background: white;
+    padding: 18px;
+    border-radius: 10px;
+    border-left: 5px solid #2563eb;
+    box-shadow: 0 2px 8px #00000010;
+}
+
+.employee-card h3 {
+    margin-bottom: 10px;
+    color: #2563eb;
+}
+
+.employee-card p {
+    margin: 6px 0;
+}
+
+.delete-btn {
+    background: #dc2626;
+}
+
+.delete-btn:hover {
+    background: #b91c1c;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+    background: white;
+    border-radius: 8px;
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .employee-list {
+        grid-template-columns: 1fr;
+    }
+}
